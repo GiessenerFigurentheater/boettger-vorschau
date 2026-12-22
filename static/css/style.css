@@ -1,0 +1,324 @@
+/* Figurentheater Böttger – Farben aus dem Logo: Marineblau, Vorhangrot, Sterngold, Creme */
+:root {
+  --blau: #1d3270;
+  --blau-dunkel: #13224f;
+  --rot: #b81d27;
+  --rot-dunkel: #8f141c;
+  --gold: #f2b632;
+  --creme: #fdf6e7;
+  --papier: #fffdf8;
+  --text: #22253a;
+  --grau: #5d6075;
+  --linie: #eadfc6;
+  --radius: 14px;
+  --schatten: 0 2px 10px rgba(29, 50, 112, .08);
+  /* Schrift: vorerst Systemschriften – eigene Webschrift folgt (static/fonts) */
+  --schrift: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --titelschrift: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", var(--schrift);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 1.0625rem/1.6 var(--schrift);
+  color: var(--text);
+  background: var(--creme);
+  overflow-wrap: break-word;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--blau); text-decoration-thickness: 1px; text-underline-offset: .15em; }
+a:hover { color: var(--rot); }
+h1, h2, h3 { font-family: var(--titelschrift); color: var(--blau); line-height: 1.2; margin: 0 0 .5em; }
+h1 { font-size: clamp(1.75rem, 6vw, 2.75rem); }
+h2 { font-size: clamp(1.3rem, 4vw, 1.7rem); }
+h3 { font-size: 1.1rem; }
+p { margin: 0 0 1em; }
+
+.rahmen { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 1rem; }
+@media (min-width: 760px) { .rahmen { padding: 0 2rem; } }
+
+.sprung { position: absolute; left: -999px; }
+.sprung:focus { left: 1rem; top: 1rem; z-index: 10; background: #fff; padding: .5rem 1rem; }
+
+/* Offene Stellen */
+mark.offen { background: #ffeb3b; color: #3a3000; padding: .05em .3em; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+/* Kopf */
+.kopf { background: var(--blau); color: #fff; border-bottom: 4px solid var(--gold); }
+.kopf-innen { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1.5rem; padding-top: .7rem; padding-bottom: .6rem; }
+.marke { color: #fff; text-decoration: none; display: flex; align-items: center; gap: .5rem; font-family: var(--titelschrift); font-size: 1.25rem; }
+.marke:hover { color: #fff; }
+.marke-stern { color: var(--gold); font-size: 1.4rem; line-height: 1; }
+.marke-text strong { color: var(--gold); }
+.menue { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .15rem .2rem; }
+.menue a { display: block; color: #fff; text-decoration: none; padding: .35rem .6rem; border-radius: 999px; font-weight: 600; font-size: .95rem; }
+.menue a:hover { background: rgba(255,255,255,.12); color: #fff; }
+.menue a[aria-current] { background: var(--gold); color: var(--blau-dunkel); }
+@media (max-width: 759px) {
+  .kopf-innen { justify-content: center; }
+  .menue { justify-content: center; }
+  .menue a { padding: .3rem .55rem; font-size: .9rem; }
+}
+
+main { padding-top: 1.5rem; padding-bottom: 3rem; }
+.block { margin: 2.2rem 0; }
+.brotkrumen { font-size: .9rem; color: var(--grau); margin-bottom: 1rem; }
+.klein { font-size: .92rem; color: var(--grau); }
+.gross { font-size: 1.15rem; }
+.text { max-width: 46rem; }
+.unterzeile { font-size: 1.15rem; color: var(--grau); }
+.hinweis { background: var(--papier); padding: 1rem; border-radius: var(--radius); }
+
+.knoepfe { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; margin: 0; }
+
+.knopf { display: inline-block; background: var(--rot); color: #fff; text-decoration: none; font-weight: 700; padding: .65rem 1.2rem; border-radius: 999px; border: 2px solid var(--rot); }
+.knopf:hover { background: var(--rot-dunkel); border-color: var(--rot-dunkel); color: #fff; }
+.knopf-hell { background: transparent; border-color: #fff; color: #fff; }
+.knopf-hell:hover { background: #fff; color: var(--blau); border-color: #fff; }
+
+/* Terminkarten */
+.monat-titel { margin-top: 2rem; padding-bottom: .3rem; border-bottom: 2px solid var(--linie); }
+.termine { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: .7rem; }
+@media (min-width: 760px) { .termine { grid-template-columns: repeat(2, 1fr); } }
+.termin a { display: flex; align-items: center; gap: .9rem; background: var(--papier); border-radius: var(--radius); padding: .75rem .9rem; text-decoration: none; color: var(--text); box-shadow: var(--schatten); border: 1px solid var(--linie); height: 100%; }
+.termin a:hover { border-color: var(--gold); color: var(--text); }
+.termin-datum { flex: 0 0 4rem; text-align: center; background: var(--blau); color: #fff; border-radius: 10px; padding: .35rem 0; line-height: 1.1; }
+.termin-datum .wt { display: block; font-size: .8rem; color: var(--gold); font-weight: 700; }
+.termin-datum .tag { display: block; font-size: 1.5rem; font-weight: 800; font-family: var(--titelschrift); }
+.termin-datum .monat { display: block; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+.termin-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.termin-titel { font-weight: 700; color: var(--blau); font-family: var(--titelschrift); font-size: 1.05rem; }
+.termin-ort { font-size: .95rem; }
+.termin-zeit { font-size: .92rem; color: var(--grau); }
+.termin-pfeil { font-size: 1.8rem; color: var(--rot); line-height: 1; }
+.termin-abgesagt .termin-titel, .termin-abgesagt time { text-decoration: line-through; }
+.badge { display: inline-block; font-size: .75rem; font-weight: 700; padding: .05rem .5rem; border-radius: 999px; margin-left: .3rem; vertical-align: middle; text-decoration: none; }
+.badge-aus { background: var(--gold); color: var(--blau-dunkel); }
+.badge-ab { background: var(--rot); color: #fff; }
+
+/* Stückkarten */
+.stuecke { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.stueck-karte a { display: flex; flex-direction: column; height: 100%; background: var(--papier); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--text); box-shadow: var(--schatten); border: 1px solid var(--linie); }
+.stueck-karte a:hover { border-color: var(--gold); color: var(--text); }
+.stueck-bild { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.stueck-text { padding: .8rem 1rem 1rem; display: flex; flex-direction: column; gap: .15rem; }
+.stueck-reihe { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--rot); font-weight: 700; }
+.stueck-titel { font-family: var(--titelschrift); font-weight: 700; color: var(--blau); font-size: 1.15rem; line-height: 1.25; }
+.stueck-unter { font-size: .95rem; color: var(--grau); }
+.stueck-termine { font-size: .85rem; margin-top: .3rem; font-weight: 600; }
+.bild-platzhalter { aspect-ratio: 4 / 3; width: 100%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1rem;
+  background: radial-gradient(circle at 20% 25%, var(--gold) 0 4px, transparent 5px) 0 0 / 46px 46px, linear-gradient(135deg, var(--blau), var(--blau-dunkel));
+  color: #fff; font-family: var(--titelschrift); font-weight: 700; font-size: 1.15rem; }
+
+/* Seitenkopf mit Bild */
+.seitenkopf { margin-bottom: 1.5rem; }
+.mit-bild { display: grid; gap: 1.25rem; align-items: center; }
+.mit-bild figure { margin: 0; }
+.kopf-bild { border-radius: var(--radius); width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (min-width: 760px) { .mit-bild { grid-template-columns: 3fr 2fr; } }
+.reihe { text-transform: uppercase; letter-spacing: .05em; color: var(--rot); font-weight: 700; margin-bottom: .3rem; }
+.credit { font-size: .8rem; color: var(--grau); margin: .3rem 0 0; }
+
+.zwei-spalten { display: grid; gap: 1rem; }
+@media (min-width: 760px) { .zwei-spalten { grid-template-columns: repeat(2, 1fr); } }
+.karte-block { margin: 0; background: var(--papier); border: 1px solid var(--linie); border-radius: var(--radius); padding: 1.1rem 1.2rem; box-shadow: var(--schatten); }
+.termin-zeilen { list-style: none; margin: 0 0 1rem; padding: 0; }
+.termin-zeilen li { padding: .5rem 0; border-bottom: 1px solid var(--linie); }
+.tz-datum { display: block; font-weight: 700; }
+.kalender-links { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .9rem; margin-top: .2rem; }
+.adresse { font-style: normal; }
+.preise { list-style: none; padding: 0; margin: 0 0 1rem; }
+.preise li { display: flex; justify-content: space-between; border-bottom: 1px dotted var(--linie); padding: .2rem 0; }
+.fakten { margin: 0 0 1rem; display: grid; gap: .2rem; }
+.fakten div { display: flex; gap: .5rem; }
+.fakten dt { font-weight: 700; min-width: 4rem; }
+.fakten dd { margin: 0; }
+.hinweis-kasten { background: var(--blau); color: #fff; border-radius: var(--radius); padding: 1.4rem 1.3rem; }
+.hinweis-kasten h2 { color: var(--gold); }
+.hinweis-kasten a:not(.knopf) { color: #fff; }
+
+/* Fuß */
+.fuss { background: var(--blau-dunkel); color: #e8ebf5; padding: 2rem 0 1rem; border-top: 4px solid var(--gold); }
+.fuss h2 { color: var(--gold); font-size: 1.1rem; }
+.fuss a { color: #fff; }
+.fuss-raster { display: grid; gap: 1rem; }
+@media (min-width: 760px) { .fuss-raster { grid-template-columns: repeat(3, 1fr); } }
+.fuss-links { list-style: none; margin: 0; padding: 0; }
+.fuss-links li { margin-bottom: .3rem; }
+.copyright { font-size: .85rem; color: #aab2cf; margin-top: 1rem; }
+
+/* Handy: Bühne kompakter, damit die Termine früher sichtbar sind */
+@media (max-width: 759px) {
+  main { padding-top: 1rem; }
+  .knopf { padding: .5rem 1rem; font-size: .95rem; }
+  .block { margin: 1.6rem 0; }
+}
+.bild-platzhalter span { background: rgba(19,34,79,.85); padding: .3rem .6rem; border-radius: 8px; }
+@media (max-width: 759px) {
+  .kopf-bild, .mit-bild .bild-platzhalter { aspect-ratio: 16 / 9; }
+}
+
+/* Text mit Bild daneben (z. B. Über uns) */
+.text-mit-bild { display: grid; gap: 1.5rem; align-items: start; }
+.seiten-bild { margin: 0; }
+.seiten-bild img { border-radius: var(--radius); box-shadow: var(--schatten); width: 100%; }
+@media (min-width: 760px) { .text-mit-bild { grid-template-columns: minmax(0, 1fr) 360px; gap: 2.5rem; } }
+@media (max-width: 759px) { .seiten-bild { max-width: 420px; } }
+.zentriert { text-align: center; }
+
+/* ---------- Auftritt auf der Startseite ----------
+   Ruhezustand (ohne Skript, „Bewegung reduzieren“): Vorhang offen, Logo steht.
+   .auftritt      = voller Ablauf, gesteuert von static/js/auftritt.js
+   .auftritt-kurz = Rückkehr von einer Unterseite: gleich offen, Figuren winken */
+.buehne { position: relative; isolation: isolate; overflow: hidden; border-radius: var(--radius); box-shadow: var(--schatten); background: #13224f; color: #fff;
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; aspect-ratio: 16 / 9; }
+.buehne-bild img, .buehne-zu, .buehne-vorhang { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.buehne-bild { z-index: 0; }
+.buehne-zu { z-index: 1; display: none; background: url("../auftritt/vorhang-quer-anfang.jpg") 50% 0 / cover; }
+.buehne-vorhang { z-index: 2; visibility: hidden; }
+.buehne-vorhang.laeuft { visibility: visible; }
+.schild { position: relative; z-index: 3; width: 37%; padding-top: 5.5%; }
+.schild::before, .schild::after { content: ""; position: absolute; bottom: 88%; width: 5px; height: 60rem; border-radius: 3px;
+  background: repeating-linear-gradient(-35deg, #e2b04a 0 4px, #a9741f 4px 7px); }
+.schild::before { left: 22%; } .schild::after { right: 22%; }
+.schild-tafel { position: relative; z-index: 1; margin: 0; line-height: 0; filter: drop-shadow(0 10px 14px rgba(0,0,0,.45)); }
+.schild-tafel img { width: 100%; height: auto; }
+.schild-zu { position: absolute; inset: 0; display: none; }
+.schild-video { position: absolute; inset: 0; width: 100%; height: 100%; visibility: hidden;
+  -webkit-mask: url("../auftritt/schild-maske.png") 0 0 / 100% 100% no-repeat; mask: url("../auftritt/schild-maske.png") 0 0 / 100% 100% no-repeat; }
+.schild-video.laeuft { visibility: visible; }
+.buehne-fuss { position: relative; z-index: 4; text-align: center; padding: 0 1rem 1.6rem; }
+.buehne-unter { color: var(--gold); font-size: 1.2rem; font-weight: 600; margin: 0 0 .7rem; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+.buehne .knopf { box-shadow: 0 3px 12px rgba(0,0,0,.45); border-color: #fff; }
+.buehne .knopf-hell { background: #13224f; }
+.konfetti { position: absolute; inset: 0; z-index: 5; width: 100%; height: 100%; pointer-events: none; }
+.buehne-pause { position: absolute; z-index: 6; right: .6rem; bottom: .6rem; font: inherit; font-size: .8rem; color: #fff; background: rgba(12,20,48,.8); border: 1px solid rgba(255,255,255,.6); border-radius: 999px; padding: .3rem .7rem; cursor: pointer; }
+.buehne-pause[hidden] { display: none; }
+@media (max-width: 759px) {
+  .buehne { aspect-ratio: 9 / 14; }
+  .buehne-zu { background-image: url("../auftritt/vorhang-hoch-anfang.jpg"); }
+  .schild { width: 84%; padding-top: 15%; }
+  .buehne-fuss { padding: 0 1rem 3rem; max-width: 17rem; }
+  .buehne-unter { font-size: 1.05rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .auftritt .buehne-zu, .auftritt .schild-zu { display: block; }
+  .auftritt .schild-offen { opacity: 0; }
+  .auftritt .schild { transform: translateY(-120%); visibility: hidden; }
+  .auftritt .buehne-unter { opacity: 0; }
+  .auftritt .faellt .schild { visibility: visible; transform: none; animation: schild-faellt 1.25s both; }
+  .auftritt .faellt .buehne-unter { opacity: 1; transition: opacity .6s .7s; }
+  .auftritt .vorhang-weg .buehne-zu, .auftritt .logo-auf .schild-zu { display: none; }
+  .auftritt .logo-auf .schild-offen { opacity: 1; }
+  @keyframes schild-faellt {
+    0%   { transform: translateY(-120%); animation-timing-function: cubic-bezier(.5, 0, .9, .6); }
+    42%  { transform: translateY(4%) rotate(.6deg); animation-timing-function: ease-out; }
+    60%  { transform: translateY(-5%) rotate(-1.1deg); animation-timing-function: ease-in-out; }
+    76%  { transform: translateY(1.6%) rotate(.7deg); animation-timing-function: ease-in-out; }
+    89%  { transform: translateY(-.8%) rotate(-.3deg); }
+    100% { transform: none; }
+  }
+}
+
+/* Stückfotos: Ausschnitt eher oben, damit die Köpfe der Puppen bleiben */
+.stueck-bild, .kopf-bild { object-position: 50% 30%; }
+.preis-kasten { max-width: 32rem; }
+.preise.gross li { font-size: 1.25rem; font-weight: 700; color: var(--blau); padding: .35rem 0; }
+
+/* Stückbild in der Terminkarte (ersetzt den Pfeil) */
+.termin-bild { flex: 0 0 64px; width: 64px; height: 64px; aspect-ratio: 1; object-fit: cover; object-position: 50% 30%; border-radius: 10px; }
+.termin-bild.bild-platzhalter { padding: 0; background-size: 18px 18px, auto; }
+.termin-bild.bild-platzhalter span { display: none; }
+@media (min-width: 760px) { .termin-bild { flex-basis: 84px; width: 84px; height: 84px; } }
+@media (max-width: 759px) {
+  .termin a { gap: .65rem; padding: .65rem .7rem; }
+  .termin-datum { flex-basis: 3.4rem; }
+  .termin-ort { font-size: .9rem; }
+}
+
+/* ==========================================================================
+   Mehr Farbe – Töne aus dem Logo
+   Dunkle Töne tragen weiße Schrift (Kontrast ≥ 4,5:1), helle Töne nur für Deko.
+   ========================================================================== */
+:root {
+  --gruen: #2a7d36;   --gruen-hell: #4caf50;    /* Kaspers Anzug */
+  --tuerkis: #0f7c8a; --tuerkis-hell: #29b6c8;  /* Konfetti */
+  --rosa: #b93a78;    --rosa-hell: #f06aa8;     /* Kleid der Prinzessin */
+  --orange: #b9560c;  --orange-hell: #f7a21b;   /* Sterne, Konfetti */
+  --lila: #6b3fa0;
+  --himmel: #1e6fb3;
+  --konfetti:
+    radial-gradient(circle, var(--rot) 0 3.5px, transparent 4px) 0 50% / 140px 14px repeat-x,
+    radial-gradient(circle, var(--gold) 0 3.5px, transparent 4px) 20px 50% / 140px 14px repeat-x,
+    radial-gradient(circle, var(--gruen-hell) 0 3.5px, transparent 4px) 40px 50% / 140px 14px repeat-x,
+    radial-gradient(circle, var(--tuerkis-hell) 0 3.5px, transparent 4px) 60px 50% / 140px 14px repeat-x,
+    radial-gradient(circle, var(--rosa-hell) 0 3.5px, transparent 4px) 80px 50% / 140px 14px repeat-x,
+    radial-gradient(circle, var(--orange-hell) 0 3.5px, transparent 4px) 100px 50% / 140px 14px repeat-x,
+    radial-gradient(circle, var(--himmel) 0 3.5px, transparent 4px) 120px 50% / 140px 14px repeat-x;
+}
+
+/* Konfetti-Bänder unter dem Kopf und über dem Fuß */
+.kopf { position: relative; margin-bottom: 28px; }   /* Platz für das Konfetti-Band */
+.kopf::after, .fuss::before { content: ""; display: block; height: 14px; background: var(--konfetti); }
+.kopf::after { position: absolute; left: 0; right: 0; top: calc(100% + 6px); }
+main.rahmen { padding-top: .6rem; padding-bottom: 3.5rem; }
+.fuss { position: relative; padding-top: 0; }
+.fuss::before { margin-bottom: 1.6rem; background-color: var(--blau-dunkel); padding: 0; }
+.fuss { border-top: none; }
+.fuss .fuss-raster { padding-top: .4rem; }
+
+/* Bunte Linie unter den Überschriften */
+main h2::after {
+  content: ""; display: block; width: 4.5rem; height: 5px; border-radius: 3px; margin-top: .35rem;
+  background: linear-gradient(90deg, var(--rot) 0 25%, var(--gold) 25% 50%, var(--gruen-hell) 50% 75%, var(--tuerkis-hell) 75%);
+}
+.monat-titel { border-bottom: none; padding-bottom: 0; }
+.hinweis-kasten h2::after { margin-left: 0; }
+.zentriert h2::after { margin-left: auto; margin-right: auto; }
+
+/* Menü: beim Darüberfahren in wechselnden Logofarben */
+.menue li:nth-child(6n+1) a:not([aria-current]):hover { background: var(--rot); }
+.menue li:nth-child(6n+2) a:not([aria-current]):hover { background: var(--gruen); }
+.menue li:nth-child(6n+3) a:not([aria-current]):hover { background: var(--tuerkis); }
+.menue li:nth-child(6n+4) a:not([aria-current]):hover { background: var(--rosa); }
+.menue li:nth-child(6n+5) a:not([aria-current]):hover { background: var(--orange); }
+.menue li:nth-child(6n+6) a:not([aria-current]):hover { background: var(--lila); }
+
+/* Terminkarten in der Farbe des Stücks */
+.termin a { border-left: 6px solid var(--farbe, var(--blau)); }
+.termin a:hover { border-color: var(--farbe, var(--gold)); }
+.termin-datum { background: var(--farbe, var(--blau)); }
+.termin-datum .wt { color: rgba(255, 255, 255, .9); }
+.termin-titel { color: var(--farbe, var(--blau)); }
+
+/* Stückkarten: farbiger Rand oben, Reihe in Stückfarbe */
+.stueck-karte a { border-top: 6px solid var(--farbe, var(--blau)); }
+.stueck-karte a:hover { border-color: var(--farbe, var(--gold)); }
+.stueck-reihe, .reihe { color: var(--farbe, var(--rot)); }
+.bild-platzhalter {
+  background:
+    radial-gradient(circle at 20% 25%, rgba(255, 255, 255, .55) 0 4px, transparent 5px) 0 0 / 46px 46px,
+    linear-gradient(135deg, var(--farbe, var(--blau)), color-mix(in srgb, var(--farbe, var(--blau)) 65%, black));
+}
+.bild-platzhalter span { background: rgba(0, 0, 0, .35); }
+
+/* Gastspiel- und Stückseiten: Kästen mit Farbstreifen */
+.gastspiel .karte-block, .stueck .karte-block { border-top: 6px solid var(--farbe, var(--blau)); }
+.gastspiel h1, .stueck h1 { color: var(--farbe, var(--blau)); }
+.gastspiel .kopf-bild, .stueck .kopf-bild { box-shadow: 0 0 0 6px var(--farbe, var(--blau)); }
+
+/* Blaue Hinweiskästen mit Konfetti in den Ecken */
+.hinweis-kasten {
+  background:
+    radial-gradient(circle at right 14px top 14px, var(--rosa-hell) 0 6px, transparent 7px),
+    radial-gradient(circle at right 34px top 26px, var(--gold) 0 4px, transparent 5px),
+    radial-gradient(circle at right 16px top 44px, var(--gruen-hell) 0 4px, transparent 5px),
+    radial-gradient(circle at right 14px bottom 14px, var(--tuerkis-hell) 0 6px, transparent 7px),
+    radial-gradient(circle at right 36px bottom 22px, var(--orange-hell) 0 4px, transparent 5px),
+    var(--blau);
+}
+
+/* Kästen der Ticketseite */
+.preis-kasten { border-top: 6px solid var(--gruen); }
+.preise.gross li:last-child span:last-child { color: var(--gruen); }

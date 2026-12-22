@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Buseck
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-buseck-kulturzentrum-2027-01-20270113T1600@figurentheate
+ r-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270113T150000Z
+DTEND:20270113T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Kulturzentrum\, Am Schloßpark 2\, 35418 Buseck
+DESCRIPTION:Puppentheater für Kinder in Buseck.\nInfos und Tickets: https:
+ //www.figurentheater-boettger.de/gastspiel/das-kleine-wir-buseck-kulturzen
+ trum-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-buseck-
+ kulturzentrum-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

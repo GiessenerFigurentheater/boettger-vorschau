@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Frankenberg (Eder)
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-frankenberg-philipp-soldan-forum-2027-02-20270215T1600@f
+ igurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270215T150000Z
+DTEND:20270215T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Philipp-Soldan-Forum\, Teichweg 3\, 35066 Frankenberg (Eder)
+DESCRIPTION:Puppentheater für Kinder in Frankenberg (Eder).\nInfos und Tic
+ kets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-fran
+ kenberg-philipp-soldan-forum-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-franken
+ berg-philipp-soldan-forum-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

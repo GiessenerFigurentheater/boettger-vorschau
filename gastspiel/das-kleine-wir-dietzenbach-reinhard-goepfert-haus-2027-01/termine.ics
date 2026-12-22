@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Dietzenbach
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-dietzenbach-reinhard-goepfert-haus-2027-01-20270117T1500
+ @figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270117T140000Z
+DTEND:20270117T144500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Reinhard-Göpfert-Haus\, Weiherstraße 24\, 63128 Dietzenbach
+DESCRIPTION:Puppentheater für Kinder in Dietzenbach.\nInfos und Tickets: h
+ ttps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-dietzenbach
+ -reinhard-goepfert-haus-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-dietzen
+ bach-reinhard-goepfert-haus-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

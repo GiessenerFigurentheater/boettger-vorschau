@@ -1,0 +1,467 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Figurentheater Böttger – Spielplan
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-kirchhain-buergerhaus-2027-01-20270108T1600@figurentheat
+ er-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270108T150000Z
+DTEND:20270108T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Bürgerhaus\, Schulstraße 4\, 35274 Kirchhain
+DESCRIPTION:Puppentheater für Kinder in Kirchhain.\nInfos und Tickets: htt
+ ps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-kirchhain-bue
+ rgerhaus-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-kirchha
+ in-buergerhaus-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-dillenburg-pfarrsaal-zum-guten-hirten-2027-01-20270112T1
+ 600@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270112T150000Z
+DTEND:20270112T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Pfarrsaal „Zum Guten Hirten“\, Wilhelmsplatz 16\, 35683 Dillen
+ burg
+DESCRIPTION:Puppentheater für Kinder in Dillenburg.\nInfos und Tickets: ht
+ tps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-dillenburg-p
+ farrsaal-zum-guten-hirten-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-dillenb
+ urg-pfarrsaal-zum-guten-hirten-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-buseck-kulturzentrum-2027-01-20270113T1600@figurentheate
+ r-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270113T150000Z
+DTEND:20270113T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Kulturzentrum\, Am Schloßpark 2\, 35418 Buseck
+DESCRIPTION:Puppentheater für Kinder in Buseck.\nInfos und Tickets: https:
+ //www.figurentheater-boettger.de/gastspiel/das-kleine-wir-buseck-kulturzen
+ trum-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-buseck-
+ kulturzentrum-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-freudenberg-lindenberg-buergerhaus-2027-01-20270116T1600
+ @figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270116T150000Z
+DTEND:20270116T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Bürgerhaus Lindenberg\, Backesweg 10\, 57258 Freudenberg-Lindenbe
+ rg
+DESCRIPTION:Puppentheater für Kinder in Freudenberg-Lindenberg.\nInfos und
+  Tickets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-
+ freudenberg-lindenberg-buergerhaus-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-freuden
+ berg-lindenberg-buergerhaus-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-dietzenbach-reinhard-goepfert-haus-2027-01-20270117T1500
+ @figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270117T140000Z
+DTEND:20270117T144500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Reinhard-Göpfert-Haus\, Weiherstraße 24\, 63128 Dietzenbach
+DESCRIPTION:Puppentheater für Kinder in Dietzenbach.\nInfos und Tickets: h
+ ttps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-dietzenbach
+ -reinhard-goepfert-haus-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-dietzen
+ bach-reinhard-goepfert-haus-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-gruenberg-ev-stadtkirche-2027-01-20270120T1600@figurenth
+ eater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270120T150000Z
+DTEND:20270120T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Großer Saal der Ev. Stadtkirche\, An der Stadtkirche 9\, 35305 Gr
+ ünberg
+DESCRIPTION:Puppentheater für Kinder in Grünberg.\nInfos und Tickets: htt
+ ps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-gruenberg-ev-
+ stadtkirche-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-gruenbe
+ rg-ev-stadtkirche-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-wetzlar-nachbarschaftszentrum-westend-2027-01-20270124T1
+ 100@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270124T100000Z
+DTEND:20270124T104500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Nachbarschaftszentrum Westend\, Lucie-Kurlbaum-Beyer-Platz 2\, 355
+ 76 Wetzlar
+DESCRIPTION:Puppentheater für Kinder in Wetzlar.\nInfos und Tickets: https
+ ://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-wetzlar-nachbar
+ schaftszentrum-westend-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-wetzlar
+ -nachbarschaftszentrum-westend-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-darmstadt-justus-liebig-haus-2027-02-20270203T1600@figur
+ entheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270203T150000Z
+DTEND:20270203T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Justus-Liebig-Haus\, Große Bachgasse 2\, 64283 Darmstadt
+DESCRIPTION:Puppentheater für Kinder in Darmstadt.\nInfos und Tickets: htt
+ ps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-darmstadt-jus
+ tus-liebig-haus-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-darmsta
+ dt-justus-liebig-haus-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
+ 1T1600@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270211T150000Z
+DTEND:20270211T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
+ 2T1600@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270212T150000Z
+DTEND:20270212T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
+ 3T1100@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270213T100000Z
+DTEND:20270213T104500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
+ 3T1400@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270213T130000Z
+DTEND:20270213T134500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
+ 4T1100@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270214T100000Z
+DTEND:20270214T104500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
+ 4T1400@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270214T130000Z
+DTEND:20270214T134500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankenberg-philipp-soldan-forum-2027-02-20270215T1600@f
+ igurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270215T150000Z
+DTEND:20270215T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Philipp-Soldan-Forum\, Teichweg 3\, 35066 Frankenberg (Eder)
+DESCRIPTION:Puppentheater für Kinder in Frankenberg (Eder).\nInfos und Tic
+ kets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-fran
+ kenberg-philipp-soldan-forum-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-franken
+ berg-philipp-soldan-forum-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
+ 8T1600@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270218T150000Z
+DTEND:20270218T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
+ 9T1600@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270219T150000Z
+DTEND:20270219T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 0T1100@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270220T100000Z
+DTEND:20270220T104500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 0T1400@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270220T130000Z
+DTEND:20270220T134500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 1T1100@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270221T100000Z
+DTEND:20270221T104500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 1T1400@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270221T130000Z
+DTEND:20270221T134500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-lauterbach-posthotel-johannesberg-2027-02-20270223T1600@
+ figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270223T150000Z
+DTEND:20270223T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Posthotel Johannesberg\, Bahnhofstraße 39\, 36341 Lauterbach
+DESCRIPTION:Puppentheater für Kinder in Lauterbach.\nInfos und Tickets: ht
+ tps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-lauterbach-p
+ osthotel-johannesberg-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-lauterb
+ ach-posthotel-johannesberg-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 5T1600@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270225T150000Z
+DTEND:20270225T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 6T1600@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270226T150000Z
+DTEND:20270226T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 7T1100@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270227T100000Z
+DTEND:20270227T104500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 7T1400@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270227T130000Z
+DTEND:20270227T134500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 8T1100@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270228T100000Z
+DTEND:20270228T104500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
+ 8T1400@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270228T130000Z
+DTEND:20270228T134500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Theaterzelt an der Bockenheimer Warte\, Carlo-Schmid-Platz 1\, 603
+ 25 Frankfurt am Main
+DESCRIPTION:Puppentheater für Kinder in Frankfurt am Main.\nInfos und Tick
+ ets: https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frank
+ furt-theaterzelt-bockenheimer-warte-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-frankfu
+ rt-theaterzelt-bockenheimer-warte-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:das-kleine-wir-giessen-kongresshalle-2027-03-20270308T1600@figurentheat
+ er-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270308T150000Z
+DTEND:20270308T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Kongresshalle Gießen\, Berliner Platz 2\, 35390 Gießen
+DESCRIPTION:Puppentheater für Kinder in Gießen.\nInfos und Tickets: https
+ ://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-giessen-kongres
+ shalle-2027-03/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-giessen
+ -kongresshalle-2027-03/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

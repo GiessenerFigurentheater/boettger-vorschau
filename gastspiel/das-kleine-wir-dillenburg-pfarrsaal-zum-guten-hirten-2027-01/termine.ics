@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Dillenburg
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-dillenburg-pfarrsaal-zum-guten-hirten-2027-01-20270112T1
+ 600@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270112T150000Z
+DTEND:20270112T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Pfarrsaal „Zum Guten Hirten“\, Wilhelmsplatz 16\, 35683 Dillen
+ burg
+DESCRIPTION:Puppentheater für Kinder in Dillenburg.\nInfos und Tickets: ht
+ tps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-dillenburg-p
+ farrsaal-zum-guten-hirten-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-dillenb
+ urg-pfarrsaal-zum-guten-hirten-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

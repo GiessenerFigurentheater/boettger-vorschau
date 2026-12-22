@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Lauterbach
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-lauterbach-posthotel-johannesberg-2027-02-20270223T1600@
+ figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270223T150000Z
+DTEND:20270223T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Posthotel Johannesberg\, Bahnhofstraße 39\, 36341 Lauterbach
+DESCRIPTION:Puppentheater für Kinder in Lauterbach.\nInfos und Tickets: ht
+ tps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-lauterbach-p
+ osthotel-johannesberg-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-lauterb
+ ach-posthotel-johannesberg-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

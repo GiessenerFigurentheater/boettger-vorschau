@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Gießen
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-giessen-kongresshalle-2027-03-20270308T1600@figurentheat
+ er-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270308T150000Z
+DTEND:20270308T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Kongresshalle Gießen\, Berliner Platz 2\, 35390 Gießen
+DESCRIPTION:Puppentheater für Kinder in Gießen.\nInfos und Tickets: https
+ ://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-giessen-kongres
+ shalle-2027-03/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-giessen
+ -kongresshalle-2027-03/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

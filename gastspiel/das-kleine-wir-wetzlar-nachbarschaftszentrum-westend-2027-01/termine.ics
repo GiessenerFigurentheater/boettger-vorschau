@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Wetzlar
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-wetzlar-nachbarschaftszentrum-westend-2027-01-20270124T1
+ 100@figurentheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270124T100000Z
+DTEND:20270124T104500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Nachbarschaftszentrum Westend\, Lucie-Kurlbaum-Beyer-Platz 2\, 355
+ 76 Wetzlar
+DESCRIPTION:Puppentheater für Kinder in Wetzlar.\nInfos und Tickets: https
+ ://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-wetzlar-nachbar
+ schaftszentrum-westend-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-wetzlar
+ -nachbarschaftszentrum-westend-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

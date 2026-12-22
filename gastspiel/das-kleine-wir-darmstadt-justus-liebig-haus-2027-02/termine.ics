@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Darmstadt
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-darmstadt-justus-liebig-haus-2027-02-20270203T1600@figur
+ entheater-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270203T150000Z
+DTEND:20270203T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Justus-Liebig-Haus\, Große Bachgasse 2\, 64283 Darmstadt
+DESCRIPTION:Puppentheater für Kinder in Darmstadt.\nInfos und Tickets: htt
+ ps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-darmstadt-jus
+ tus-liebig-haus-2027-02/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-darmsta
+ dt-justus-liebig-haus-2027-02/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Das kleine WIR – Kirchhain
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:das-kleine-wir-kirchhain-buergerhaus-2027-01-20270108T1600@figurentheat
+ er-boettger.de
+DTSTAMP:20261222T214711Z
+DTSTART:20270108T150000Z
+DTEND:20270108T154500Z
+SUMMARY:Das kleine WIR – Figurentheater Böttger
+LOCATION:Bürgerhaus\, Schulstraße 4\, 35274 Kirchhain
+DESCRIPTION:Puppentheater für Kinder in Kirchhain.\nInfos und Tickets: htt
+ ps://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-kirchhain-bue
+ rgerhaus-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/das-kleine-wir-kirchha
+ in-buergerhaus-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
