@@ -21,16 +21,18 @@
       setTimeout(function () {   // iPhones laden Videos oft erst, wenn sie abgespielt werden → kurz anspielen und zurückspulen
         if (v.readyState >= 3) return;
         var p = v.play();
-        if (p) p.then(function () { v.pause(); v.currentTime = 0; clearTimeout(t); ja(); }, function (e) { if (e.name === "NotAllowedError") { clearTimeout(t); nein(e); } });
+        if (p) p.then(function () { if (v.wirdGezeigt) return; v.pause(); v.currentTime = 0; clearTimeout(t); ja(); }, function (e) { if (e.name === "NotAllowedError") { clearTimeout(t); nein(e); } });
       }, 1200);
     });
   }
   function zeigen(v) {   // erst einblenden, wenn wirklich ein Bild da ist – sonst blitzt es
     return new Promise(function (ja, nein) {
-      function da() { v.classList.add("laeuft"); ja(); }
+      var aus = false, t = setTimeout(function () { aus = true; nein(new Error("kein Bild")); }, 3000);   // nie hängen bleiben
+      function da() { if (aus) return; clearTimeout(t); v.classList.add("laeuft"); ja(); }
+      v.wirdGezeigt = true;   // ab hier darf das Anspielen aus bereit() nicht mehr anhalten
       if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(da);   // genau beim ersten Bild, sonst fehlt der Anfang des Clips
-      else (function pruefen() { if (v.currentTime > 0) da(); else setTimeout(pruefen, 15); })();
-      var p = v.play(); if (p) p.catch(nein);
+      else (function pruefen() { if (v.currentTime > 0) da(); else if (!aus) setTimeout(pruefen, 15); })();
+      var p = v.play(); if (p) p.catch(function (e) { aus = true; clearTimeout(t); nein(e); });
     });
   }
   function warten(ms) { return new Promise(function (ja) { setTimeout(ja, ms); }); }
