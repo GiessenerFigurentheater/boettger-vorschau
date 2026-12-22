@@ -18,11 +18,18 @@
       var t = setTimeout(function () { nein(new Error("dauert zu lange")); }, ms);
       v.addEventListener("canplay", function () { clearTimeout(t); ja(); }, { once: true });
       v.addEventListener("error", function () { clearTimeout(t); nein(new Error("Ladefehler")); }, { once: true });
+      setTimeout(function () {   // iPhones laden Videos oft erst, wenn sie abgespielt werden → kurz anspielen und zurückspulen
+        if (v.readyState >= 3) return;
+        var p = v.play();
+        if (p) p.then(function () { v.pause(); v.currentTime = 0; clearTimeout(t); ja(); }, function (e) { if (e.name === "NotAllowedError") { clearTimeout(t); nein(e); } });
+      }, 1200);
     });
   }
   function zeigen(v) {   // erst einblenden, wenn wirklich ein Bild da ist – sonst blitzt es
     return new Promise(function (ja, nein) {
-      v.addEventListener("timeupdate", function () { v.classList.add("laeuft"); ja(); }, { once: true });
+      function da() { v.classList.add("laeuft"); ja(); }
+      if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(da);   // genau beim ersten Bild, sonst fehlt der Anfang des Clips
+      else (function pruefen() { if (v.currentTime > 0) da(); else setTimeout(pruefen, 15); })();
       var p = v.play(); if (p) p.catch(nein);
     });
   }
@@ -62,20 +69,29 @@
   document.addEventListener("visibilitychange", steuern);
   if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { sichtbar = e[0].isIntersecting; steuern(); }).observe(b);
 
-  laden(winken, winken.dataset.quelle);
-  if (kurz) { winkenStarten().catch(function () {}); return; }
+  /* Im Hintergrund geöffneter Tab: Browser laden und spielen dort keine Videos → erst beginnen, wenn die Seite zu sehen ist */
+  if (document.hidden) document.addEventListener("visibilitychange", function warte() {
+    if (document.hidden) return;
+    document.removeEventListener("visibilitychange", warte); beginnen();
+  });
+  else beginnen();
 
-  laden(vorhang, vorhang.dataset.quelle + (handy ? "hoch" : "quer") + ".mp4");
-  laden(auf, auf.dataset.quelle);
-  Promise.all([bereit(vorhang, 4000), bereit(auf, 4000)])
-    .then(function () { return zeigen(vorhang); })
-    .then(function () { b.classList.add("vorhang-weg"); return warten(1500); })
-    .then(function () { b.classList.add("faellt"); return warten(1350); })
-    .then(function () { auf.playbackRate = TEMPO_VORHANG; return zeigen(auf); })
-    .then(function () { b.classList.add("logo-auf"); return figurenDa(); })
-    .then(function () { konfetti(); return ende(auf); })
-    .then(winkenStarten)
-    .catch(function () { if (!fertig) { fertigesBild(); winkenStarten().catch(function () {}); } });
+  function beginnen() {
+    laden(winken, winken.dataset.quelle);
+    if (kurz) { winkenStarten().catch(function () {}); return; }
+
+    laden(vorhang, vorhang.dataset.quelle + (handy ? "hoch" : "quer") + ".mp4");
+    laden(auf, auf.dataset.quelle);
+    Promise.all([bereit(vorhang, 6000), bereit(auf, 6000)])
+      .then(function () { return zeigen(vorhang); })
+      .then(function () { b.classList.add("vorhang-weg"); return warten(1500); })
+      .then(function () { b.classList.add("faellt"); return warten(1350); })
+      .then(function () { auf.playbackRate = TEMPO_VORHANG; return zeigen(auf); })
+      .then(function () { b.classList.add("logo-auf"); return figurenDa(); })
+      .then(function () { konfetti(); return ende(auf); })
+      .then(winkenStarten)
+      .catch(function () { if (!fertig) { fertigesBild(); winkenStarten().catch(function () {}); } });
+  }
 
   /* Konfetti und Sterne in den Logofarben, einmalig, etwa 4 Sekunden */
   function konfetti() {
