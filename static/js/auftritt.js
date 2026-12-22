@@ -28,10 +28,11 @@
   function zeigen(v) {   // erst einblenden, wenn wirklich ein Bild da ist – sonst blitzt es
     return new Promise(function (ja, nein) {
       var aus = false, t = setTimeout(function () { aus = true; nein(new Error("kein Bild")); }, 3000);   // nie hängen bleiben
-      function da() { if (aus) return; clearTimeout(t); v.classList.add("laeuft"); ja(); }
+      function da() { if (aus) return; aus = true; clearTimeout(t); v.classList.add("laeuft"); ja(); }
       v.wirdGezeigt = true;   // ab hier darf das Anspielen aus bereit() nicht mehr anhalten
       if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(da);   // genau beim ersten Bild, sonst fehlt der Anfang des Clips
-      else (function pruefen() { if (v.currentTime > 0) da(); else if (!aus) setTimeout(pruefen, 15); })();
+      var genug = v.requestVideoFrameCallback ? .4 : 0;   // meldet der Browser kein Bild, obwohl das Video läuft, trotzdem weiter
+      (function pruefen() { if (aus) return; if (v.currentTime > genug) da(); else setTimeout(pruefen, 15); })();
       var p = v.play(); if (p) p.catch(function (e) { aus = true; clearTimeout(t); nein(e); });
     });
   }
