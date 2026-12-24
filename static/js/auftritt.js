@@ -152,11 +152,25 @@
   }
   function alle() { karten.forEach(start); }
 
+  /* Erst losfliegen, wenn die Fotos da sind (höchstens 2,5 Sekunden warten) */
+  function fotos(ks) {
+    return Promise.all(ks.map(function (k) {
+      var i = k.querySelector("img"); if (!i) return;
+      i.loading = "eager";
+      return i.decode ? i.decode().catch(function () {}) : null;
+    }));
+  }
+  function startMitFoto(ks) {
+    var los = function () { ks.forEach(start); };
+    setTimeout(los, 2500); fotos(ks).then(los);
+  }
+  if (document.readyState === "complete") fotos(karten); else window.addEventListener("load", function () { fotos(karten); });
+
   var io = new IntersectionObserver(function (e) {
     e.forEach(function (x) {
       if (!x.isIntersecting) return;
       io.unobserve(x.target);
-      if (faecher) alle(); else start(x.target);
+      startMitFoto(faecher ? karten : [x.target]);
     });
   }, { threshold: faecher ? .4 : .25 });
   karten.forEach(function (k) { k.classList.add("wartet"); if (!faecher) io.observe(k); });
