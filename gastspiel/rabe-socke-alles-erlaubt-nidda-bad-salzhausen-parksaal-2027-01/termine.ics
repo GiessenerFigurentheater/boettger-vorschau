@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Figurentheater Böttger//Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Der kleine Rabe Socke – Alles erlaubt – Nidda-Bad Salzhaus
+ en
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:rabe-socke-alles-erlaubt-nidda-bad-salzhausen-parksaal-2027-01-20270110
+ T1530@figurentheater-boettger.de
+DTSTAMP:20261224T144737Z
+DTSTART:20270110T143000Z
+DTEND:20270110T151500Z
+SUMMARY:Der kleine Rabe Socke – Alles erlaubt – Figurentheater Böttger
+LOCATION:Parksaal\, Im Park 1\, 63667 Nidda-Bad Salzhausen
+DESCRIPTION:Puppentheater für Kinder in Nidda-Bad Salzhausen.\nInfos und T
+ ickets: https://www.figurentheater-boettger.de/gastspiel/rabe-socke-alles-
+ erlaubt-nidda-bad-salzhausen-parksaal-2027-01/
+URL:https://www.figurentheater-boettger.de/gastspiel/rabe-socke-alles-erlau
+ bt-nidda-bad-salzhausen-parksaal-2027-01/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -99,6 +99,8 @@ main { padding-top: 1.5rem; padding-bottom: 3rem; }
 
 /* Stückkarten */
 .stuecke { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+@media (min-width: 700px) { .stuecke-drei { grid-template-columns: repeat(3, minmax(0, 1fr)); } }   /* Startseite: genau drei nebeneinander */
+.mehr-knopf { text-align: center; margin: 1.4rem 0 0; }
 .stueck-karte a { display: flex; flex-direction: column; height: 100%; background: var(--papier); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: var(--text); box-shadow: var(--schatten); border: 1px solid var(--linie); }
 .stueck-karte a:hover { border-color: var(--gold); color: var(--text); }
 .stueck-bild { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
