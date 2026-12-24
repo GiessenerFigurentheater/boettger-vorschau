@@ -128,3 +128,38 @@
     requestAnimationFrame(bild);
   }
 })();
+
+/* Stück-Kacheln auf der Startseite: fliegen beim Herunterscrollen einmal herein (Aussehen in style.css, „Kacheln fliegen“).
+   Ohne Skript, bei „Bewegung reduzieren“ oder in alten Browsern stehen sie einfach da. */
+(function () {
+  "use strict";
+  var liste = document.querySelector(".stuecke-drei"), html = document.documentElement;
+  if (!liste || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var karten = [].slice.call(liste.children), unterwegs = 0,
+      faecher = matchMedia("(min-width: 700px)").matches;   // nebeneinander: alle zusammen als Fächer, sonst jede Kachel für sich
+
+  function start(k) {
+    if (!k.classList.contains("wartet")) return;
+    k.classList.remove("wartet"); k.classList.add("fliegt");
+    unterwegs++; html.classList.add("kacheln-fliegen");
+    var fertig = function () {
+      if (!k.classList.contains("fliegt")) return;
+      k.classList.remove("fliegt");
+      if (--unterwegs === 0) html.classList.remove("kacheln-fliegen");
+    };
+    k.addEventListener("animationend", function (e) { if (e.target === k) fertig(); });
+    setTimeout(fertig, 3000);
+  }
+  function alle() { karten.forEach(start); }
+
+  var io = new IntersectionObserver(function (e) {
+    e.forEach(function (x) {
+      if (!x.isIntersecting) return;
+      io.unobserve(x.target);
+      if (faecher) alle(); else start(x.target);
+    });
+  }, { threshold: faecher ? .4 : .25 });
+  karten.forEach(function (k) { k.classList.add("wartet"); if (!faecher) io.observe(k); });
+  if (faecher) io.observe(liste);
+  liste.addEventListener("focusin", alle);   // Bedienung mit der Tastatur: nichts Unsichtbares anspringen
+})();

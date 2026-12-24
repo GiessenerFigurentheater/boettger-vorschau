@@ -324,3 +324,37 @@ main h2::after {
 /* Kästen der Ticketseite */
 .preis-kasten { border-top: 6px solid var(--gruen); }
 .preise.gross li:last-child span:last-child { color: var(--gruen); }
+
+/* Termin wird größer, wenn der Mauszeiger darauf steht (nur mit Maus, nicht auf dem Handy) oder er mit der Tastatur gewählt ist */
+@media (hover: hover) and (pointer: fine) {
+  .termin a:hover { transform: scale(1.06); box-shadow: 0 10px 26px rgba(19, 34, 79, .28); position: relative; z-index: 2; }
+}
+.termin a:focus-visible { transform: scale(1.06); position: relative; z-index: 2; }
+@media (prefers-reduced-motion: no-preference) { .termin a { transition: transform .2s ease-out, box-shadow .2s ease-out; } }
+
+/* ---------- Kacheln fliegen (Startseite, gesteuert von static/js/auftritt.js) ----------
+   Computer: Stapel kommt von links, öffnet sich als Fächer, verteilt sich auf die Plätze.
+   Handy: jede Kachel einzeln, abwechselnd von links und rechts. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .kacheln-fliegen, .kacheln-fliegen body { overflow-x: clip; }   /* nur solange etwas fliegt: kein seitliches Scrollen */
+  .stueck-karte.wartet { opacity: 0; }
+  .stueck-karte.fliegt { animation: kachel-seite .8s cubic-bezier(.2, .8, .3, 1) both; --von: -105vw; --dreh: -14deg; }
+  .stueck-karte.fliegt:nth-child(even) { --von: 105vw; --dreh: 14deg; }
+  @keyframes kachel-seite {
+    0%   { transform: translateX(var(--von)) rotate(var(--dreh)); }
+    75%  { transform: translateX(0) rotate(calc(var(--dreh) * -.12)); }
+    100% { transform: none; }
+  }
+}
+@media screen and (min-width: 700px) and (prefers-reduced-motion: no-preference) {
+  .stuecke-drei .stueck-karte.fliegt { position: relative; transform-origin: 50% 115%; animation: kachel-faecher 1.7s both; }
+  .stuecke-drei .stueck-karte:nth-child(1) { --mitte: calc(100% + 1rem); --faecher: -13deg; }
+  .stuecke-drei .stueck-karte:nth-child(2) { --mitte: 0%; --faecher: 0deg; z-index: 1; }
+  .stuecke-drei .stueck-karte:nth-child(3) { --mitte: calc(-100% - 1rem); --faecher: 13deg; z-index: 2; }
+  @keyframes kachel-faecher {
+    0%   { transform: translateX(calc(var(--mitte) - 100vw)) rotate(-16deg); animation-timing-function: cubic-bezier(.2, .75, .35, 1); }
+    38%  { transform: translateX(var(--mitte)) rotate(0deg); animation-timing-function: cubic-bezier(.3, 0, .3, 1.35); }
+    60%  { transform: translateX(var(--mitte)) rotate(var(--faecher)); animation-timing-function: cubic-bezier(.45, 0, .2, 1.12); }
+    100% { transform: none; }
+  }
+}

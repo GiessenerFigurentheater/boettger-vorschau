@@ -10,7 +10,7 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
  1T1600@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270211T150000Z
 DTEND:20270211T154500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -26,7 +26,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
  2T1600@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270212T150000Z
 DTEND:20270212T154500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -42,7 +42,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
  3T1100@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270213T100000Z
 DTEND:20270213T104500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
  3T1400@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270213T130000Z
 DTEND:20270213T134500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
  4T1100@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270214T100000Z
 DTEND:20270214T104500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -90,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
  4T1400@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270214T130000Z
 DTEND:20270214T134500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -106,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
  8T1600@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270218T150000Z
 DTEND:20270218T154500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -122,7 +122,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027021
  9T1600@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270219T150000Z
 DTEND:20270219T154500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -138,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  0T1100@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270220T100000Z
 DTEND:20270220T104500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -154,7 +154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  0T1400@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270220T130000Z
 DTEND:20270220T134500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -170,7 +170,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  1T1100@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270221T100000Z
 DTEND:20270221T104500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -186,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  1T1400@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270221T130000Z
 DTEND:20270221T134500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -202,7 +202,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  5T1600@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270225T150000Z
 DTEND:20270225T154500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -218,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  6T1600@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270226T150000Z
 DTEND:20270226T154500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -234,7 +234,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  7T1100@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270227T100000Z
 DTEND:20270227T104500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  7T1400@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270227T130000Z
 DTEND:20270227T134500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -266,7 +266,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  8T1100@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270228T100000Z
 DTEND:20270228T104500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
@@ -282,7 +282,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:das-kleine-wir-frankfurt-theaterzelt-bockenheimer-warte-2027-02-2027022
  8T1400@figurentheater-boettger.de
-DTSTAMP:20261224T144737Z
+DTSTAMP:20261224T145956Z
 DTSTART:20270228T130000Z
 DTEND:20270228T134500Z
 SUMMARY:Das kleine WIR – Figurentheater Böttger
